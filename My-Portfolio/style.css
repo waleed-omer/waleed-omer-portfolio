@@ -725,6 +725,20 @@ nav a:hover {
     background: linear-gradient(135deg, #182C3C, #203D48);
 }
 
+/* Project card with a real screenshot instead of a drawn preview */
+
+.project-visual.has-image {
+    padding: 0;
+}
+
+.project-image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: top;
+}
+
 .visual-label {
     color: #00D4FF;
     font-size: 12px;
